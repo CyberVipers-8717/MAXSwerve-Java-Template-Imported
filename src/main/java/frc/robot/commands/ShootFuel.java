@@ -27,6 +27,7 @@ public class ShootFuel extends Command {
         } else {
             launcher.stopQueuer();
             System.out.println("Waiting for shooter to reach target RPM.");
+            System.out.println("Current RPM: " + launcher.getRPM());
         }
         
         System.out.println("Shooter is running at: " + launcher.getRPM());
